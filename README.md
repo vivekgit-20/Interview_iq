@@ -55,7 +55,7 @@ Add screenshots of:
 1. Clone the repository
 
 ```bash
-git clone https://github.com/vivekgit-20/InterviewIQ
+git clone https://github.com/vivekgit-20/Interview_iq
 ```
 
 2. Install dependencies
