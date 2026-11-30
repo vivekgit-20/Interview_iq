@@ -4,7 +4,7 @@ An AI-powered interview preparation platform that helps users prepare for techni
 
 ## Live Demo
 
-https://interviewiq-vaph.onrender.com
+https://interviewiwq-frontend.onrender.com
 
 ## Features
 
